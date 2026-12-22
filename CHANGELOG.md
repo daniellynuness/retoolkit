@@ -1,5 +1,10 @@
 # retoolkit Changelog
 
+## 2026.12
+
+* Changes:
+  * Updated current tools.
+
 ## 2026.04
 
 * Added: 
